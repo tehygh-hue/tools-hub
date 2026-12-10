@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tehygh-hue.dynv6.net/sitemap.xml
+Sitemap: https://paycheck-lab.dynv6.net/sitemap.xml
+Sitemap: https://fitmacro-calc.dynv6.net/sitemap.xml
+Sitemap: https://tiny-web-tools.dynv6.net/sitemap.xml
+Sitemap: https://sprout-printables.dynv6.net/sitemap.xml
+Sitemap: https://us-policy-ledger.dynv6.net/sitemap.xml
+Sitemap: https://kr-fiscal-check.dynv6.net/sitemap.xml
